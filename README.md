@@ -57,9 +57,15 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Enterprise](https://www.enterprise.com)** | **[Service Operations Summer Internship - 2027](https://jobright.ai/jobs/info/6b0eba1f8da39f9dd1b92d4d?utm_campaign=1058&utm_source=git)** | St. Louis, MO, United States | Hybrid | Dec 01 |
+| **[Lucas IT Sol](https://www.lucasitsol.com/)** | **[IT Support Tech - Intern](https://jobright.ai/jobs/info/6b0eb7a87e6652edfa94b775?utm_campaign=1058&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 01 |
+| **[Amplify](http://www.amplify.com)** | **[Summer 2027: Customer Experience Intern](https://jobright.ai/jobs/info/6ad66a853dc655658d8e5d3a?utm_campaign=1058&utm_source=git)** | United States | Remote | Dec 01 |
+| **[Red River Credit Union (RRCU)](https://www.rrfcu.com)** | **[Technology Intern](https://jobright.ai/jobs/info/6b0dfb1f39539c788e6de001?utm_campaign=1058&utm_source=git)** | Texarkana, TX, United States | On Site | Dec 01 |
+| **[FTAI Aviation](http://www.ftaiaviation.com/)** | **[Facilities & Operational Support Intern](https://jobright.ai/jobs/info/6b0eb744ee8438c63c01544a?utm_campaign=1058&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 01 |
 | **[Federal Express Corporation](https://careers.fedex.com/?utm_domicile=unspecified&utm_persona=unspecified&utm_trackedsource=srm_linkedin_company&utm_subco=FEC)** | **[Customer Pickup Experience Coordination Intern Summer 2027](https://jobright.ai/jobs/info/6b0ea0297e6652edfa94aeef?utm_campaign=1058&utm_source=git)** | Columbus, OH, United States | On Site | Dec 01 |
+| **[Spectrum](https://www.spectrum.com)** | **[2027 Summer Intern: Associate Billing Solutions Analyst (Customer Operations)](https://jobright.ai/jobs/info/6ad48fc6f04335fc70edbd0a?utm_campaign=1058&utm_source=git)** | Maryland Heights, MO, United States | On Site | Dec 01 |
 | **[Amplify](http://www.amplify.com)** | **[Summer 2027: IT Services Intern](https://jobright.ai/jobs/info/6ad66a89950ef68d51839aa8?utm_campaign=1058&utm_source=git)** | United States | Remote | Dec 01 |
-| **[Western National Insurance](https://wnins.com)** | **[Personal Lines Underwriting Intern](https://jobright.ai/jobs/info/6ab27b6d8254c44790e555fd?utm_campaign=1058&utm_source=git)** | Edina, MN, United States | On Site | Nov 30 |
+| **[Western National Insurance](https://wnins.com)** | **[Personal Lines Underwriting Intern](https://jobright.ai/jobs/info/6ad772fd3dc655658d8ec4e7?utm_campaign=1058&utm_source=git)** | Edina, MN, United States | On Site | Nov 30 |
 | ↳ | **[Personal Lines Underwriting Intern](https://jobright.ai/jobs/info/6ab2800930340229a322dd62?utm_campaign=1058&utm_source=git)** | Anchorage, AK, United States | On Site | Nov 30 |
 | **[Wolf & Company, P.C.](http://wolfandco.com)** | **[Service Desk Intern - Spring 2027](https://jobright.ai/jobs/info/6b0e662b7e6652edfa94a5b4?utm_campaign=1058&utm_source=git)** | Boston, MA, United States | On Site | Nov 30 |
 | **[Baptist Memorial Health Care](http://www.baptistonline.org/)** | **[Intern-Nurse II 3 South Med Surg](https://jobright.ai/jobs/info/69c450d9d5a1016e98db7317?utm_campaign=1058&utm_source=git)** | 6019 Walnut Grove Road, Memphis, TN, 38120, US | On Site | Nov 30 |
@@ -96,8 +102,8 @@ For a complete list, click the following sortable link below:
 | **[Flowers Early Learning](https://tricountyhs.org)** | **[Data Entry Assistant](https://jobright.ai/jobs/info/6b0da6aa39539c788e6daa43?utm_campaign=1058&utm_source=git)** | Paw Paw, MI, United States | On Site | Nov 30 |
 | **[Signal Centers](https://signalcenters.org)** | **[IT Intern](https://jobright.ai/jobs/info/6b0dc852621caf01dbd9e618?utm_campaign=1058&utm_source=git)** | Chattanooga, TN, United States | On Site | Nov 30 |
 | **[CAE](http://www.cae.com)** | **[C-IT-175 IT Technologist Intern](https://jobright.ai/jobs/info/6b0dc6d2c5b0bc482623e6f7?utm_campaign=1058&utm_source=git)** | Montreal, Quebec, Canada | On Site | Nov 30 |
-| **[CVS Health](https://www.cvshealth.com/)** | **[Foreign Pharmacy Grad - International Pharmacy Intern](https://jobright.ai/jobs/info/6ab30f6a8254c44790e590c7?utm_campaign=1058&utm_source=git)** | Phoenix, AZ, United States | On Site | Nov 30 |
-| ↳ | **[Foreign Pharmacy Grad - International Pharmacy Intern](https://jobright.ai/jobs/info/6ab3490e1e4847ddae918e44?utm_campaign=1058&utm_source=git)** | Henderson, NV, United States | On Site | Nov 30 |
+| **[CVS Health](https://www.cvshealth.com/)** | **[Foreign Pharmacy Grad - International Pharmacy Intern](https://jobright.ai/jobs/info/6ab3490e1e4847ddae918e44?utm_campaign=1058&utm_source=git)** | Henderson, NV, United States | On Site | Nov 30 |
+| ↳ | **[Foreign Pharmacy Grad - International Pharmacy Intern](https://jobright.ai/jobs/info/6ab30f6a8254c44790e590c7?utm_campaign=1058&utm_source=git)** | Phoenix, AZ, United States | On Site | Nov 30 |
 | **[Diamond Baseball Holdings](http://diamondbaseballholdings.com/)** | **[Intern, Event Center (58263)](https://jobright.ai/jobs/info/6b0dc75e2899ca384738a139?utm_campaign=1058&utm_source=git)** | Reading, PA 19605, United States | On Site | Nov 30 |
 | **[Houston City College](http://www.hccs.edu/)** | **[Student Intern](https://jobright.ai/jobs/info/6b0dbdebf91499900ee58fb5?utm_campaign=1058&utm_source=git)** | Houston, TX, United States | On Site | Nov 30 |
 | **[VEG ER for Pets](https://veterinaryemergencygroup.com)** | **[Intern IT Support Specialist I - White Plains, NY](https://jobright.ai/jobs/info/6ae8bfd7fb2cd420ace68578?utm_campaign=1058&utm_source=git)** | White Plains, NY, United States | On Site | Nov 30 |
@@ -111,7 +117,6 @@ For a complete list, click the following sortable link below:
 | **[S&T Bank](https://www.stbank.com/)** | **[Intern- Solution Center](https://jobright.ai/jobs/info/6b0d93494ecd54c2a7ec8ad2?utm_campaign=1058&utm_source=git)** | United States | On Site | Nov 30 |
 | **[Progress Rail, A Caterpillar Company](http://www.progressrail.com/)** | **[Intern III, Student Support](https://jobright.ai/jobs/info/6b0d9b452899ca38473882c5?utm_campaign=1058&utm_source=git)** | La Grange, IL, United States | On Site | Nov 30 |
 | ↳ | **[Intern III, Student Support](https://jobright.ai/jobs/info/6b0d8fee621caf01dbd9c416?utm_campaign=1058&utm_source=git)** | LaGrange, IL, United States | On Site | Nov 30 |
-| **[Red River Credit Union (RRCU)](https://www.rrfcu.com)** | **[Technology Intern](https://jobright.ai/jobs/info/6b0dfb1f39539c788e6de001?utm_campaign=1058&utm_source=git)** | Texarkana, TX, United States | On Site | Nov 30 |
 | **[Diocese of Saint Petersburg](http://www.dosp.org)** | **[Jesuit High School IT Internship Unpaid](https://jobright.ai/jobs/info/6b0d852b621caf01dbd9c054?utm_campaign=1058&utm_source=git)** | Tampa, FL, United States | On Site | Nov 30 |
 | **[BorgWarner](http://www.borgwarner.com)** | **[IT Technician Intern](https://jobright.ai/jobs/info/6a997bd3ad752e2ad54ffc2c?utm_campaign=1058&utm_source=git)** | North Carolina, United States | On Site | Nov 30 |
 | **[Mercy Medical Center, Baltimore, MD](https://mdmercy.com)** | **[Intern](https://jobright.ai/jobs/info/6b0d7be54ecd54c2a7ec84b2?utm_campaign=1058&utm_source=git)** | Ellicott City, MD, United States | On Site | Nov 30 |
@@ -130,31 +135,26 @@ For a complete list, click the following sortable link below:
 | **[Caterpillar Inc.](https://www.caterpillar.com)** | **[2027 IT Intern](https://jobright.ai/jobs/info/6a8d5504d34f700f87fd3f40?utm_campaign=1058&utm_source=git)** | San Diego, CA, United States | On Site | Nov 29 |
 | **[Taulia](http://www.taulia.com)** | **[AI Implementation Support Intern](https://jobright.ai/jobs/info/6b0d391839539c788e6d8c3e?utm_campaign=1058&utm_source=git)** | San Francisco, CA, United States | On Site | Nov 29 |
 | **[SeaWorld Parks & Entertainment](https://unitedparks.com/)** | **[Summer Internship - Guest Services](https://jobright.ai/jobs/info/6b0d1cf04ecd54c2a7ec7602?utm_campaign=1058&utm_source=git)** | Orlando, FL, United States | On Site | Nov 29 |
-| ↳ | **[Summer Internship - Guest Arrivals](https://jobright.ai/jobs/info/6b0d1cfa621caf01dbd9b0af?utm_campaign=1058&utm_source=git)** | Orlando, Florida, United States | On Site | Nov 29 |
 | ↳ | **[Summer Internship - Resort Services](https://jobright.ai/jobs/info/6b0d1cef73801517ffcc3d25?utm_campaign=1058&utm_source=git)** | Orlando, FL, United States | On Site | Nov 29 |
 | ↳ | **[Summer Internship - IT Technician](https://jobright.ai/jobs/info/6b0d1cf04ecd54c2a7ec7601?utm_campaign=1058&utm_source=git)** | Orlando, Florida, United States | On Site | Nov 29 |
+| ↳ | **[Summer Internship - Guest Arrivals](https://jobright.ai/jobs/info/6b0d1cf373801517ffcc3d28?utm_campaign=1058&utm_source=git)** | Orlando, Florida, United States | On Site | Nov 29 |
 | **[Tuff City Records](http://www.tuffcity.com)** | **[Record Company Assistant Intern](https://jobright.ai/jobs/info/6a51de9bbf63b66c7997e2be?utm_campaign=1058&utm_source=git)** | New York, NY, United States | On Site | Nov 29 |
 | **[Schindler Elevator Corporation (U.S.)](http://www.schindler.com/)** | **[IT Infrastructure Intern Job Details / Schindler Group](https://jobright.ai/jobs/info/6b0e50587e6652edfa949f3b?utm_campaign=1058&utm_source=git)** | Morristown, NJ, United States | On Site | Nov 29 |
 | **[BMO](http://www.bmo.com)** | **[Service Representative, Summer 2027 (Coop/Internship) - 4 Months](https://jobright.ai/jobs/info/6b0de8fc39539c788e6dd58d?utm_campaign=1058&utm_source=git)** | Mississauga, ON, Canada | On Site | Nov 29 |
 | **[Walgreens](https://www.walgreens.com)** | **[Pharmacy Intern](https://jobright.ai/jobs/info/6b0c8f2b2baa9fb07ea4cb0b?utm_campaign=1058&utm_source=git)** | Bealeton, Virginia, United States | On Site | Nov 29 |
 | **[BNY](https://www.bny.com)** | **[2027 BNY Summer Internship Program – Client Service (Houston, TX)](https://jobright.ai/jobs/info/6ab6e35cba1c25652c610802?utm_campaign=1058&utm_source=git)** | Houston, TX, United States | On Site | Nov 29 |
-| **[Walgreens](https://www.walgreens.com)** | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a6cd1cfca1f933846600cdf?utm_campaign=1058&utm_source=git)** | Chelsea, MA, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a5352be8a74e077472f80b3?utm_campaign=1058&utm_source=git)** | Westhampton Beach, NY, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a911f08a198864866763dcb?utm_campaign=1058&utm_source=git)** | Little Rock, AR, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a9f5c11a7ba386c5d674e88?utm_campaign=1058&utm_source=git)** | Savannah, Georgia, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a6c26a7ca1f9338465fe15d?utm_campaign=1058&utm_source=git)** | Leland, NC, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern Grad- Sign-on Bonus Available](https://jobright.ai/jobs/info/6a8d190dd34f700f87fd391e?utm_campaign=1058&utm_source=git)** | Draper, UT, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a7aa05abb6ca93ae561c54d?utm_campaign=1058&utm_source=git)** | Austin, TX, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6aa57400930bff471a29ec92?utm_campaign=1058&utm_source=git)** | Goldsboro, NC, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a912f1fd96ad228f126408a?utm_campaign=1058&utm_source=git)** | Melbourne, FL, United States | On Site | Nov 29 |
+| **[Walgreens](https://www.walgreens.com)** | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a8f5d31a10ee661e24d7e17?utm_campaign=1058&utm_source=git)** | Los Angeles, CA, United States | On Site | Nov 29 |
+| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a6cd1cfca1f933846600cdf?utm_campaign=1058&utm_source=git)** | Chelsea, MA, United States | On Site | Nov 29 |
+| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a7aa915a26ccc369f83f0cf?utm_campaign=1058&utm_source=git)** | Shreveport, LA, United States | On Site | Nov 29 |
+| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6aa5bc5d42411952ff9a99d1?utm_campaign=1058&utm_source=git)** | Gig Harbor, WA, United States | On Site | Nov 29 |
+| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a91324a2e254e06fb9f3ba3?utm_campaign=1058&utm_source=git)** | Battle Creek, MI, United States | On Site | Nov 29 |
+| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a989a9311f73b6462c8f9d9?utm_campaign=1058&utm_source=git)** | Tampa, FL, United States | On Site | Nov 29 |
+| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a8b38e34afae74a083508d5?utm_campaign=1058&utm_source=git)** | Lancaster, CA, United States | On Site | Nov 29 |
 | ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a8d1a0ad34f700f87fd3936?utm_campaign=1058&utm_source=git)** | Fairborn, OH, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a7f807ab56bea5779c0c2a8?utm_campaign=1058&utm_source=git)** | Wake Forest, North Carolina, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a8d42782f736c304f2a90cd?utm_campaign=1058&utm_source=git)** | Edwardsville, IL, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a8d1c60cde3717f9e9c022f?utm_campaign=1058&utm_source=git)** | Baltimore, MD, United States | On Site | Nov 29 |
 | ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a911ef48ffa38557e6cf9f8?utm_campaign=1058&utm_source=git)** | Stuart, FL, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a92fb0e9864261ccd2a18ff?utm_campaign=1058&utm_source=git)** | Fredericksburg, VA, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a7ecee119ce4e6e9d934605?utm_campaign=1058&utm_source=git)** | El Paso, TX, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a8299b3379c304e892f2f34?utm_campaign=1058&utm_source=git)** | Sun City West, AZ, United States | On Site | Nov 29 |
+| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a92fa6d8e5968545337a4f5?utm_campaign=1058&utm_source=git)** | Saratoga Springs, NY, United States | On Site | Nov 29 |
+| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a85726c2f4f0014cae24b42?utm_campaign=1058&utm_source=git)** | Winchester, VA, United States | On Site | Nov 29 |
+| ↳ | **[Pharmacy Intern Grad](https://jobright.ai/jobs/info/6a911f13d96ad228f1263f3c?utm_campaign=1058&utm_source=git)** | Miami, FL, United States | On Site | Nov 29 |
 | ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a911ef6d96ad228f1263f2f?utm_campaign=1058&utm_source=git)** | Columbus, OH, United States | On Site | Nov 29 |
-| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a8d42bea5639a48103257d2?utm_campaign=1058&utm_source=git)** | Houston, TX, United States | On Site | Nov 29 |
+| ↳ | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a911ef82e254e06fb9f39e3?utm_campaign=1058&utm_source=git)** | Saint Paul, MN, United States | On Site | Nov 29 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
