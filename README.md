@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Great Wolf Lodge](http://www.greatwolf.com)** | **[Summer Hospitality Internship Program](https://jobright.ai/jobs/info/6b2551bdb389ac6326abfcc0?utm_campaign=1058&utm_source=git)** | Perryville, MD, United States | On Site | Dec 18 |
+| **[OPmobility](https://www.opmobility.com)** | **[SITE IT OPERATIONS TRAINEE](https://jobright.ai/jobs/info/6af7ed88c7349029d7099943?utm_campaign=1058&utm_source=git)** | Anderson, SC, United States | On Site | Dec 18 |
+| **[Michael Baker International](http://mbakerintl.com/)** | **[IT Support Desk Intern](https://jobright.ai/jobs/info/6ad05c13fe4980b99fedc41a?utm_campaign=1058&utm_source=git)** | Moon Township, PA, United States | Hybrid | Dec 18 |
 | **[Cardinal Group Companies](https://cardinalgroup.com)** | **[Leasing Community Intern](https://jobright.ai/jobs/info/6b253f198c05d77f412636c8?utm_campaign=1058&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 18 |
 | ↳ | **[Leasing Community Intern](https://jobright.ai/jobs/info/6b253f15b389ac6326abf5c3?utm_campaign=1058&utm_source=git)** | Tampa, FL, United States | On Site | Dec 18 |
 | **[Circle K](https://www.circlek.com)** | **[Préposé(e) service clientèle STAGE -ACT](https://jobright.ai/jobs/info/6b079d621c953ffe4a37dc21?utm_campaign=1058&utm_source=git)** | Gatineau, QC, Canada | On Site | Dec 18 |
@@ -69,6 +72,7 @@ For a complete list, click the following sortable link below:
 | **[Blue Cross Blue Shield of Michigan](http://www.bcbsm.com/)** | **[2027 Summer Intern-Information Technology](https://jobright.ai/jobs/info/6a984decaf954907d657278f?utm_campaign=1058&utm_source=git)** | Detroit, MI, United States | Hybrid | Dec 18 |
 | **[Corsair](http://www.corsair.com)** | **[Customer Care IT Intern](https://jobright.ai/jobs/info/6b24ef8b14df4cb6e63c1e6e?utm_campaign=1058&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
 | **[Atlantic Health](http://www.atlantichealth.org)** | **[Ambulatory Analyst Intern](https://jobright.ai/jobs/info/6b248bf2155d4348d2e2fa5f?utm_campaign=1058&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 17 |
+| **[Toho Water Authority](https://www.tohowater.com/)** | **[Intern - Information Technology](https://jobright.ai/jobs/info/6b2558456b78cb638370434a?utm_campaign=1058&utm_source=git)** | Kissimmee, FL, United States | On Site | Dec 17 |
 | **[Hancock Health](https://www.hancockregionalhospital.org/)** | **[Wellness Center Intern](https://jobright.ai/jobs/info/6b070ac86c5083822fdc6320?utm_campaign=1058&utm_source=git)** | Greenfield, IN, United States | On Site | Dec 17 |
 | **[Sun Prairie Area School District](https://www.sunprairieschools.org/)** | **[Technology - Seasonal Technology Support Intern](https://jobright.ai/jobs/info/6b24bb6c79cb96bfd8bf475f?utm_campaign=1058&utm_source=git)** | Sun Prairie, WI, United States | On Site | Dec 17 |
 | **[Wolf Trap Foundation for the Performing Arts](https://www.wolftrap.org/)** | **[Intern, Information Technology (Summer 2027) (33108)](https://jobright.ai/jobs/info/6b122bb159467c9f3c099e0d?utm_campaign=1058&utm_source=git)** | Vienna, VA, United States | On Site | Dec 17 |
@@ -79,7 +83,8 @@ For a complete list, click the following sortable link below:
 | **[CVS Health](https://www.cvshealth.com/)** | **[Pharmacy Intern](https://jobright.ai/jobs/info/6a705517b85a7d35acd1bb8b?utm_campaign=1058&utm_source=git)** | Lincoln, NE, United States | On Site | Dec 17 |
 | **[Barracuda](http://www.barracuda.com/netcontinuum)** | **[Salesforce Administrator Intern](https://jobright.ai/jobs/info/6b2478f8155d4348d2e2f200?utm_campaign=1058&utm_source=git)** | Campbell, California, United States | Hybrid | Dec 17 |
 | **[Louisiana Economic Development](https://www.opportunitylouisiana.com/)** | **[Intern - Technical Writer / Data Analytics Analyst](https://jobright.ai/jobs/info/6b121264ceef8eadd2d72ded?utm_campaign=1058&utm_source=git)** | Bossier City, LA, United States | Hybrid | Dec 17 |
-| **[Brown & Brown](https://brown-brown.nl)** | **[Intern](https://jobright.ai/jobs/info/6b251e1f095adb91852831b5?utm_campaign=1058&utm_source=git)** | Brentwood, TN, United States | On Site | Dec 17 |
+| **[Hewlett Packard Enterprise](https://www.hpe.com)** | **[Intern- Bachelors Tech](https://jobright.ai/jobs/info/6b254f958adab3bec56080f0?utm_campaign=1058&utm_source=git)** | Aguadilla, PR, United States | On Site | Dec 17 |
+| **[Brown & Brown](https://brown-brown.nl)** | **[Intern](https://jobright.ai/jobs/info/6b251e39095adb91852831b9?utm_campaign=1058&utm_source=git)** | Brentwood, TN, United States | On Site | Dec 17 |
 | **[Mouser](http://mouser.com)** | **[Service Excellence Intern](https://jobright.ai/jobs/info/6b246f20d32cd76f641e8b9f?utm_campaign=1058&utm_source=git)** | Mansfield, TX, United States | On Site | Dec 17 |
 | **[Atlantic Health](http://www.atlantichealth.org)** | **[Visiting Nurse Services (Intake) Intern](https://jobright.ai/jobs/info/6b248be8155d4348d2e2fa5d?utm_campaign=1058&utm_source=git)** | Summit, NJ, United States | On Site | Dec 17 |
 | **[Coach Canada](https://www.coachcanada.com)** | **[IT Internship](https://jobright.ai/jobs/info/6b244214426e365208325379?utm_campaign=1058&utm_source=git)** | Peterborough, ON, Canada | Hybrid | Dec 17 |
@@ -92,8 +97,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Access Your Future Service Intern](https://jobright.ai/jobs/info/6a709039e2b7476e7b2097f9?utm_campaign=1058&utm_source=git)** | Great Falls, MT, United States | On Site | Dec 17 |
 | ↳ | **[Access Your Future Service Intern](https://jobright.ai/jobs/info/6a5d8981686b4755d1e1df01?utm_campaign=1058&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 17 |
 | **[Terex Corporation](http://www.terex.com)** | **[High School Apprentice](https://jobright.ai/jobs/info/6b22bf97714c4b0694cedcb7?utm_campaign=1058&utm_source=git)** | Snyder, Nebraska, United States | On Site | Dec 17 |
-| **[FM](https://www.fm.com)** | **[Client Service Intern](https://jobright.ai/jobs/info/6ae3c26b77c09cb3bd4a8d64?utm_campaign=1058&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 17 |
-| ↳ | **[Client Service Intern](https://jobright.ai/jobs/info/6aea55df4f991d64376cd19b?utm_campaign=1058&utm_source=git)** | Cleveland, OH, United States | On Site | Dec 17 |
+| **[FM](https://www.fm.com)** | **[Client Service Intern](https://jobright.ai/jobs/info/6aea55df4f991d64376cd19b?utm_campaign=1058&utm_source=git)** | Cleveland, OH, United States | On Site | Dec 17 |
+| ↳ | **[Client Service Intern](https://jobright.ai/jobs/info/6ae3c26b77c09cb3bd4a8d64?utm_campaign=1058&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 17 |
 | ↳ | **[Client Service Intern](https://jobright.ai/jobs/info/6ad62b83950ef68d51836bfc?utm_campaign=1058&utm_source=git)** | Parsippany, NJ, United States | On Site | Dec 17 |
 | **[Midea America](https://www.midea.com/us/)** | **[Technical Service & Product Support Intern](https://jobright.ai/jobs/info/6b2414bc4f423626a864c3db?utm_campaign=1058&utm_source=git)** | Parsippany, NJ, United States | On Site | Dec 17 |
 | **[Hickory Crawdads](http://www.milb.com/index.jsp?sid=t448)** | **[2027 General Internship](https://jobright.ai/jobs/info/6b24139d426e365208323bef?utm_campaign=1058&utm_source=git)** | Hickory, NC, United States | On Site | Dec 17 |
@@ -152,9 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Rheem Manufacturing Company](http://www.rheem.com)** | **[IT End User Services Intern](https://jobright.ai/jobs/info/6b22f4efd650a1260a429388?utm_campaign=1058&utm_source=git)** | Fort Smith, AR, United States | On Site | Dec 16 |
 | **[Cardinal Group Companies](https://cardinalgroup.com)** | **[Leasing Community Intern](https://jobright.ai/jobs/info/6b230595714c4b0694cf139e?utm_campaign=1058&utm_source=git)** | Goleta, CA, United States | On Site | Dec 16 |
 | **[POWERX](http://www.powerxco.com)** | **[Field Service Technician Intern](https://jobright.ai/jobs/info/6b22eccc93b485be54342dd1?utm_campaign=1058&utm_source=git)** | Dallas, TX, United States | On Site | Dec 16 |
-| ↳ | **[Field Service Technician Intern](https://jobright.ai/jobs/info/6b22d570714c4b0694ceebab?utm_campaign=1058&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 16 |
-| ↳ | **[Field Service Technician Intern](https://jobright.ai/jobs/info/6b21c6641622c669628fe5b3?utm_campaign=1058&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 16 |
-| ↳ | **[Field Service Technician Intern](https://jobright.ai/jobs/info/6b21d7dc3313803f2058193f?utm_campaign=1058&utm_source=git)** | Denver, CO, United States | On Site | Dec 16 |
-| ↳ | **[Field Service Technician Intern](https://jobright.ai/jobs/info/6b22a658665b591caac3ae0c?utm_campaign=1058&utm_source=git)** | Ashburn, VA, United States | On Site | Dec 16 |
-| ↳ | **[Field Service Technician Intern](https://jobright.ai/jobs/info/6b22b359d650a1260a425c69?utm_campaign=1058&utm_source=git)** | Tulsa, OK, United States | On Site | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
